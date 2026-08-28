@@ -72,7 +72,7 @@ Computer Science Student | Data Science & Machine Learning Enthusiast
 ---
 
 ## 📄 CV
-📎 [View My CV](https://drive.google.com/file/d/1qsA9PjQMd9TdImoXkut6TQOdsWdbQ9_x/view?usp=sharing)
+📎 [View My CV](https://drive.google.com/file/d/1rt2oiMpoNBVutU5jzO7Py5tYN8PWvz0C/view?usp=sharing)
 
 ---
 
