@@ -35,6 +35,7 @@ Computer Science Student | Data Science & Machine Learning Enthusiast
 - MySQL  
 - SQL Server  
 - VS CODE
+- n8n
 ---
 
 ## 📊 Data Science & Machine Learning
@@ -43,7 +44,8 @@ Computer Science Student | Data Science & Machine Learning Enthusiast
 - Feature Engineering  
 - Machine Learning Models  
 - Deep Learning (CNN)  
-- Regression, Classification & Clustering  
+- Regression, Classification & Clustering
+- AI Agent
 
 ---
 
